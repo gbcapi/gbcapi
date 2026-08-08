@@ -31,20 +31,20 @@ Gosto de entender o sistema de ponta a ponta: como o front conversa com o back, 
 | **Back-end** | Spring Boot · Spring Security · Spring Data JPA · Hibernate |
 | **Front-end** | Thymeleaf · JavaScript ES6+ · CSS Modular · Leaflet.js |
 | **Banco de Dados** | MySQL · PostgreSQL |
-| **Infra & Deploy** | Cloudinary (CDN) · Git & GitHub |
+| **Infra & Deploy** | Railway · Cloudinary (CDN) · Git & GitHub |
 | **Ferramentas** | Eclipse · VS Code · Maven · Postman |
 
 ---
 
 ## 🚀 Projeto em Destaque: Guardiões das Águas
 
-**Frontend Developer & Backend Config** — plataforma web para o projeto de extensão da UFU (financiado por CNPq, MCTI e Ministério das Mulheres), conectando meninas e mulheres a iniciativas de saneamento ambiental pelo Brasil. Desenvolvido em dupla.
+**Frontend Developer & Backend Config** — plataforma web para o projeto de extensão da UFU, conectando meninas e mulheres a iniciativas de saneamento ambiental pelo Brasil. Desenvolvido em equipe.
 
 | Frente | O que fiz |
 |---|---|
 | **Frontend** | Migração completa da interface para Spring Boot + Thymeleaf, com fragmentos reutilizáveis (header/footer) e arquitetura CSS modular (23 arquivos) |
 | **Backend** | Configuração de Spring Security, JPA/Hibernate, e ambientes separados para MySQL (local) e PostgreSQL (produção) |
-| **Deploy** | Responsável pelo deploy da aplicação em produção via Railway |
+| **Deploy** | Responsável pelo deploy da aplicação via Railway (ambiente de testes, hoje encerrado) |
 
 ```
 Stack do projeto:  Java 17 · Spring Boot 3 · Spring Security · PostgreSQL
@@ -57,14 +57,13 @@ Stack do projeto:  Java 17 · Spring Boot 3 · Spring Security · PostgreSQL
 
 ---
 
-## 🎓 Formação
+## 🎓 Formação Técnica
 
 | Formação | Instituição | Status |
 |---|---|---|
-| Análise e Desenvolvimento de Sistemas | UNIUBE | Cursando (4º/5º sem.) |
+| Análise e Desenvolvimento de Sistemas | UNIUBE | Cursando (4º sem.) |
 | Técnico em Informática para Internet | SENAI | 2025 – 2026 |
 | Desenvolvedor Front-End (200h) | SENAI | Concluído |
-| Auxiliar de Contabilidade (200h) | Prime Educ | Concluído |
 
 ---
 
@@ -80,3 +79,5 @@ Stack do projeto:  Java 17 · Spring Boot 3 · Spring Security · PostgreSQL
 ---
 
 <div align="center">
+<sub>Sempre aprendendo, sempre buildando. 🔧</sub>
+</div>
