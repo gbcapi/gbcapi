@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌊 GABRIEL CAPATI
+# GABRIEL CAPATI
 
 ### Estudante de Análise e Desenvolvimento de Sistemas | Full Stack Developer em Formação
 
