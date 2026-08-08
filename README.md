@@ -26,11 +26,12 @@ Gosto de entender o sistema de ponta a ponta: como o front conversa com o back, 
 
 | Categoria | Tecnologias |
 |---|---|
-| **Linguagens** | Java · JavaScript · C · HTML5 · CSS3 |
+| **Linguagens de Programação** | Java · JavaScript · C |
+| **Marcação & Estilização** | HTML5 · CSS3 |
 | **Back-end** | Spring Boot · Spring Security · Spring Data JPA · Hibernate |
 | **Front-end** | Thymeleaf · JavaScript ES6+ · CSS Modular · Leaflet.js |
 | **Banco de Dados** | MySQL · PostgreSQL |
-| **Infra & Deploy** | Railway · Cloudinary (CDN) · Git & GitHub |
+| **Infra & Deploy** | Cloudinary (CDN) · Git & GitHub |
 | **Ferramentas** | Eclipse · VS Code · Maven · Postman |
 
 ---
